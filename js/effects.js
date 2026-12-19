@@ -1,0 +1,1 @@
+(()=>{if(!('IntersectionObserver'in window))return;const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.tile,.feature-card,.profile-card,.seal-card,.dimension-card').forEach(x=>io.observe(x))})();
